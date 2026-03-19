@@ -1,0 +1,36 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+.app {
+  margin-top: 100px;
+}
+
+.counter-container {
+  background: white;
+  padding: 30px;
+  width: 250px;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0px 5px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  font-size: 40px;
+}
+
+.buttons button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.buttons button:hover {
+  background: #0056b3;
+}
